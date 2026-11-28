@@ -42,11 +42,11 @@ Con todo esto dicho, {t}{r}¡Feliz cumpleaños!{/r}{/t} {r}Se te quiere.{/r}
 
 Con dedicación;
 
-{s}- att: ༺ 𖤐 𖤓C̶α̷ɓ̽͡a Vσ̶l̽͜d (o Caballero3 -> Tu mafioso de confianza ;) ){/s}"""
+{s}- att: ༺ 𖤐 𖤓C̶α̷ɓ̽͡a Vσ̶l̽͜d (o Caballero3 -> Tu mafioso calabacín de confianza ;) ){/s}"""
 
 ETIQUETAS_VALIDAS = {"r", "t", "p", "s"}
 
-# El absoluto INFIERNO :(. De aquí para abajo serán definiciones que el sistema tiene que usar para poder personalizar y darle color a la página emergente
+# El absoluto INFIERNO aquí abajo en adelante (esto es lo que tiene no usar html...) :(. De aquí para abajo serán definiciones que el sistema tiene que usar para poder personalizar y darle color a la página emergente
 def parsear(texto):
     resultado = []
     activas = []
