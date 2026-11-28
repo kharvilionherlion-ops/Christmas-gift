@@ -2,8 +2,8 @@
 
 	- Abrir fichero .png. ¿Mejor ir de peor a mejor, no?
 	- Descargar y ejecutar scripts de Python (.py). Puedes ejecutarlos en el orden que gustes.
-	- (Opcional) Acceder al código fuente de los ficheros .py con algún intérprete de código de alto nivel; podrás observar algún que otro detalle extra para ti
-
+	- (opcional) Fíjate bien el código, a lo mejor hay pequeñas cosas por ahí escondidas ;]
+	
 ## ¡Importante!
 
 	- Debes de ejecutar los .py DIRECTAMENTE con Python si quieres ver el programa funcionando correctamente. En caso de que quieras ver el código;
