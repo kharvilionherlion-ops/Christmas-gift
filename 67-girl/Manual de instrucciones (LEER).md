@@ -1,7 +1,7 @@
 # Orden de ejecución de los ficheros teórico (intenta seguirlo para no llevarte ningún spoiler o algo semejante):
 
 	- Abrir fichero .png. ¿Mejor ir de peor a mejor, no?
-	- Descargar y ejecutar scripts de Python (.py). Puedes ejecutarlos en el orden que gustes.
+	- Descargar y ejecutar scripts de Python (.py) junto al fichero de audio (.mp3, pero no lo abras). Puedes ejecutarlos en el orden que gustes.
 	- (opcional) Fíjate bien el código, a lo mejor hay pequeñas cosas por ahí escondidas ;]
 	
 ## ¡Importante!
