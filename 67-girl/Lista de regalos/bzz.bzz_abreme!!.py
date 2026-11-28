@@ -85,7 +85,7 @@ def dibujar_tarta(c, cx, base_y):
         c.create_oval(x - 3, cima - 68, x + 3, cima - 56,
                       fill="#ffe66d", outline="")
 
-# Hace sonar la música de fondo, ¡yupi!
+# Hace sonar la música de fondo
 def reproducir_audio():
     ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "arya_cumple.mp3")
     try:
@@ -114,8 +114,8 @@ def mostrar_ventana(raiz, nombre):
 
     c.create_text(cx, 625, text="Con mucho cariño y aprecio;",
                   font=("Georgia", 12, "italic"), fill="#555555")
-    c.create_text(cx, 650, text="- Tu querido 'pequeño' mafioso calabacín de Whisky",
-                  font=("Georgia", 12, "italic"), fill="#555555")
+    c.create_text(cx, 650, text="- Tu querido 'pequeño' mafioso calabacín de Whisky", # Tadaa :]
+                  font=("Georgia", 12, "italic"), fill="#555555") 
     
     raiz.deiconify()
     reproducir_audio()
