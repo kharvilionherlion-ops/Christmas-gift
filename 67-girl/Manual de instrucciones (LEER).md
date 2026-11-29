@@ -11,9 +11,7 @@
 
 	- NO ejecutes el mp3. Le quitarás un poco la gracia al asunto.
 
-	- Recomiendo instalar VS Code en caso de que te interese leer el código fuente de los programas dados a su legibilidad y fiabilidad.
-
-	- En caso de que veas bugs/glitchs o haya algo que no te guste, te pido mil disculpas de antemano. Lo hice tal y como pude en mi experiencia e
+	- En caso de que veas bugs/glitches en los scripts o haya algo que no te guste, te pido mil disculpas de antemano. Lo hice tal y como pude en mi experiencia e
   	- intento de muestra de afecto para este día especial tuyo. Todo problema será solucionado (espero), para cuando haya una próxima vez (si la hay).
 
 	- Cuidado con modificar valores y la configuración de los ficheros ejecutables de Python. Si buscas escribir algún texto o probar, recuerda antes
