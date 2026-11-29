@@ -5,3 +5,5 @@ empedernido (como yo, por eso es mi perro, JAJAJAJA). No era algo que tenía pen
 ¡Yo también quiero tener algo para poder flexear!
 
 No tengo mucho más que añadir, espero que lo ames tanto como lo amo yo :D.
+
+![Descripción de la foto](foto_cuco.png)
