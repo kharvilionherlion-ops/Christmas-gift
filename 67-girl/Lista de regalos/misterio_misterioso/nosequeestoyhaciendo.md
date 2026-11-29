@@ -6,4 +6,4 @@ empedernido (como yo, por eso es mi perro, JAJAJAJA). No era algo que tenía pen
 
 No tengo mucho más que añadir, espero que lo ames tanto como lo amo yo :D.
 
-![Descripción de la foto](foto_cuco.png)
+![Descripción de la foto](foto_cuco!.png)
