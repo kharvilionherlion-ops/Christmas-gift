@@ -158,7 +158,7 @@ if __name__ == "__main__":
     Carta(ventana)
     ventana.mainloop()
 
-# Eres muy traviesa mirando por aquí ;)
+# Eres muy traviesa mirando por aquí
 # Espero que te haya gustado todo lo que he hecho, ahora mismo esto lo escribo cerca de las 2:00AM, día 25/11/2026. Estuviste inactiva hoy, lo cual es una pena
 # pero aproveché para poder trabajar en ti. En caso de que no pueda recibir de ti respuesta en ese día, espero que esté todo bien por allí.
 
