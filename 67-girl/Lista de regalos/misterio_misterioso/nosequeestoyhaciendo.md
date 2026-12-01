@@ -6,4 +6,6 @@ empedernido (como yo, por eso es mi perro, JAJAJAJA). No era algo que tenía pen
 
 No tengo mucho más que añadir, espero que lo ames tanto como lo amo yo :D.
 
+(Tranquila que está vivo, solo que lo pillé muy metido en el sueño.)
+
 ![Holiii](Foto.cuco!.jpg)
