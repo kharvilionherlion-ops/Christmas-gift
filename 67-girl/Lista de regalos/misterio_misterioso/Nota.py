@@ -163,7 +163,7 @@ class Nota:
         elif caracter == "\n":
             espera += PAUSA_SALTO_MS
         self.root.after(espera, self.escribir)
-    # Dibujo de símbolo de Arya
+    # Dibujo de símbolo (nickname) de Arya
     def dibujar(self):
         if self.contador == 0 and self.fila == 0 and self.columna == 0:
             self.desvanecer()
